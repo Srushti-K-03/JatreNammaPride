@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="22dp"
+    android:background="#FFF8E7">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🤖 AI Assistant"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#8B0000"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ask questions about events &amp; festival services"
+        android:textSize="18sp"
+        android:textColor="#5D4037"
+        android:layout_marginBottom="26dp"/>
+
+    <EditText
+        android:id="@+id/etQuestion"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Ask something..."
+        android:textSize="16sp"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="18dp"/>
+
+    <Button
+        android:id="@+id/btnAsk"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Ask AI"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#8B0000"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tvResponse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AI responses appear here..."
+        android:textSize="18sp"
+        android:textColor="#4E342E"
+        android:background="#FFFFFF"
+        android:padding="18dp"/>
+
+</LinearLayout>

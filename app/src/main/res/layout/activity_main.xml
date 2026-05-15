@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="#FFF8E7">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jatre Namma Pride"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#8B0000"
+        android:gravity="center"
+        android:layout_marginBottom="18dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Explore Karnataka Jatres &amp; Festivals"
+        android:textSize="20sp"
+        android:textColor="#5D4037"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="50dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerVillage"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#B71C1C"
+        android:padding="10dp"
+        android:layout_marginBottom="35dp"/>
+
+    <Button
+        android:id="@+id/btnContinue"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="Continue"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#C62828"/>
+
+</LinearLayout>

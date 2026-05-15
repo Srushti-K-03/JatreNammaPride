@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- TITLE -->
+
+        <TextView
+            android:id="@+id/tvVillage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Village"
+            android:textSize="38sp"
+            android:textStyle="bold"
+            android:textColor="#8B0000"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explore Live Events &amp; Festival Services"
+            android:textSize="19sp"
+            android:textColor="#5D4037"
+            android:layout_marginBottom="34dp"/>
+
+
+        <!-- LIVE SCHEDULE CARD -->
+
+        <LinearLayout
+            android:id="@+id/btnSchedule"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="20dp"
+            android:elevation="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📅 Live Schedule"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#8B0000"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View today's live festival events"
+                android:textSize="17sp"
+                android:textColor="#5D4037"
+                android:layout_marginTop="14dp"/>
+
+        </LinearLayout>
+
+
+        <!-- LOST & FOUND CARD -->
+
+        <LinearLayout
+            android:id="@+id/btnLost"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="20dp"
+            android:elevation="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎒 Lost &amp; Found"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#8B0000"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Report or view lost/found items"
+                android:textSize="17sp"
+                android:textColor="#5D4037"
+                android:layout_marginTop="14dp"/>
+
+        </LinearLayout>
+
+
+        <!-- AI ASSISTANT CARD -->
+
+        <LinearLayout
+            android:id="@+id/btnAI"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="#FFFFFF"
+            android:elevation="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🤖 AI Assistant"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#8B0000"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Get smart event guidance"
+                android:textSize="17sp"
+                android:textColor="#5D4037"
+                android:layout_marginTop="14dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
