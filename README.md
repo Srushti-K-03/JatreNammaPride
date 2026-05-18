@@ -65,3 +65,11 @@ The main objective of this project is to provide a centralized digital platform 
 # GitHub Repository
 
 [JatreNammaPride GitHub Repository](https://github.com/Srushti-K-03/JatreNammaPride)
+
+# How to Run
+
+1. Clone the repository
+2. Open project in Android Studio
+3. Connect Firebase using google-services.json
+4. Sync Gradle files
+5. Run the application on emulator or Android device
